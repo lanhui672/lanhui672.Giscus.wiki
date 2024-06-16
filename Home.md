@@ -1,0 +1,2 @@
+Welcome to the lanhui672.Giscus wiki!
+[https://github.com/lanhui672/lanhui672.Giscus/blob/main/%E5%8D%95%E8%AF%8D%E4%B9%8B%E9%97%B4-%E5%9F%BA%E7%A1%80%E8%AF%8D.pdf](https://github.com/lanhui672/lanhui672.Giscus/blob/main/%E5%8D%95%E8%AF%8D%E4%B9%8B%E9%97%B4-%E5%9F%BA%E7%A1%80%E8%AF%8D.pdf)
